@@ -23,7 +23,7 @@ use — or just `source` it directly.
 ### Plain zsh (no plugin manager)
 
 ```sh
-git clone https://github.com/<you>/iterm-tab-color.git ~/.zsh/iterm-tab-color
+git clone https://github.com/povilasjurcys/iterm-tab-auto-color.git ~/.zsh/iterm-tab-color
 ```
 
 Add to `~/.zshrc`:
@@ -35,7 +35,7 @@ source ~/.zsh/iterm-tab-color/iterm-tab-color.plugin.zsh
 ### Oh My Zsh
 
 ```sh
-git clone https://github.com/<you>/iterm-tab-color.git \
+git clone https://github.com/povilasjurcys/iterm-tab-auto-color.git \
   ${ZSH_CUSTOM:-~/.oh-my-zsh/custom}/plugins/iterm-tab-color
 ```
 
@@ -48,7 +48,7 @@ plugins=(... iterm-tab-color)
 ### zinit
 
 ```sh
-zinit load <you>/iterm-tab-color
+zinit load povilasjurcys/iterm-tab-auto-color
 ```
 
 ### antidote
@@ -56,14 +56,14 @@ zinit load <you>/iterm-tab-color
 Add to your bundle file:
 
 ```
-<you>/iterm-tab-color
+povilasjurcys/iterm-tab-auto-color
 ```
 
 ### sheldon
 
 ```toml
 [plugins.iterm-tab-color]
-github = "<you>/iterm-tab-color"
+github = "povilasjurcys/iterm-tab-auto-color"
 ```
 
 Open a new iTerm2 tab and `cd` into a directory — the tab color should update.
@@ -124,6 +124,11 @@ set_tab_color_from_project   # re-runs the project lookup
 Remove the plugin from your plugin manager / `~/.zshrc` and delete the cloned
 directory. Open a new iTerm2 tab to drop the customized colors.
 
+## Code of Conduct
+
+This project follows the [Contributor Covenant](CODE_OF_CONDUCT.md). Be kind,
+be respectful, and assume good faith.
+
 ## License
 
-MIT.
+[MIT](LICENSE.txt) © Povilas Jurcys.
